@@ -2,7 +2,7 @@
 
 פרויקט קטן למתחילים, עם הסברים בעברית בתוך הקוד. לומדים איך לחלק תוכנית לכמה קבצים ולחבר ביניהם.
 
-<img width="800" alt="הקוד של הפרויקט והפלט שלו בטרמינל" src="https://github.com/user-attachments/assets/70eaad26-7db0-4259-9f23-b0eeee6c6159" />
+<img width="1487" height="920" alt="image" src="https://github.com/user-attachments/assets/25d0f9cc-9683-4706-a190-6d9cf03b8acc" />
 
 ## מה לומדים
 
